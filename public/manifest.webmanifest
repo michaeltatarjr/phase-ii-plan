@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Phase II Meal Plan",
+  "short_name": "Phase II",
+  "description": "Three-week Phase II cholesterol-lowering meal plan with recipes, shopping and prep.",
+  "theme_color": "#1a1814",
+  "background_color": "#0f0e0b",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
