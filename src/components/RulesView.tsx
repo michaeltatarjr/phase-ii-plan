@@ -28,7 +28,10 @@ export function RulesView({ state, actions }: ViewProps) {
       <Callout title="Rules that shape the plan">
         Soups and chili are eaten as stand-alone meals, with no other drinks near them, because the handout limits fluids
         with meals to about 4 oz. Beans, lentils and chickpeas stay at 3 or fewer meals a week. Red meat is not
-        scheduled, so any steaks (2 per month) are on top of this plan. There is no dairy anywhere in the plan.
+        scheduled, so any steaks (2 per month) are on top of this plan. There is no dairy anywhere in the plan. Lemon and lime
+        juice are fine when they are pure juice with no additives, or squeezed fresh. The Indian, Italian, German and
+        South American recipes (#37-56) are swap-in dinners, not part of the three weeks. Count their oil, fruit and
+        limited-tier tags toward that week&apos;s limits.
       </Callout>
     </div>
   );

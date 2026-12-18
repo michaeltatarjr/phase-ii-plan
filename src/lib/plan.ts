@@ -12,7 +12,18 @@ export const SLOTS: { key: "B" | "L" | "S" | "D"; label: string; when: When }[] 
 
 export const LAST_RECIPE = Math.max(...Object.keys(RECIPES).map(Number));
 
-export const FILTERS = ["All", "Quick", "Mexican", "Eggs", "Chip swap", "Eat alone"] as const;
+export const FILTERS = [
+  "All",
+  "Quick",
+  "Mexican",
+  "Indian",
+  "Italian",
+  "German",
+  "South American",
+  "Eggs",
+  "Chip swap",
+  "Eat alone",
+] as const;
 export type RecipeFilter = (typeof FILTERS)[number];
 
 export function entryName(e: Entry): string {
@@ -150,6 +161,7 @@ export function tagsFor(n: number): string[] {
   if (rec.quick) tags.push("Quick");
   if (rec.chip) tags.push("Chip swap");
   if (rec.mexican) tags.push("Mexican");
+  if (rec.cuisine) tags.push(rec.cuisine);
   if (rec.egg) tags.push("Eggs");
   if (rec.fluid) tags.push("Eat alone");
   if (rec.flags?.includes("c1221")) tags.push("12-21% carb");

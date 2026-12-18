@@ -60,8 +60,8 @@ describe("parseState", () => {
 
 describe("sanitizeRecipeId and sanitizeStartDate", () => {
   it("accepts only integer ids that exist", () => {
-    expect(sanitizeRecipeId(36)).toBe(36);
-    expect(sanitizeRecipeId(37)).toBe(1);
+    expect(sanitizeRecipeId(56)).toBe(56);
+    expect(sanitizeRecipeId(57)).toBe(1);
     expect(sanitizeRecipeId(1.5)).toBe(1);
     expect(sanitizeRecipeId("3")).toBe(1);
     expect(sanitizeRecipeId("__proto__")).toBe(1);

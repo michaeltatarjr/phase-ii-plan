@@ -66,7 +66,7 @@ export default function App() {
       <header className="top">
         <p className="brand">Phase II</p>
         <h1>Meal plan</h1>
-        <p className="eyebrow">3 weeks · 36 recipes · no dairy</p>
+        <p className="eyebrow">3 weeks · 56 recipes · no dairy</p>
       </header>
 
       <nav className="nav" aria-label="Primary">

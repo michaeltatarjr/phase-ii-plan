@@ -55,10 +55,25 @@ describe("plan data integrity", () => {
     expect(ids).toEqual(Array.from({ length: LAST_RECIPE }, (_, i) => i + 1));
   });
 
-  it("schedules every recipe at least once", () => {
+  it("schedules every core recipe at least once", () => {
+    // Cuisine recipes (#37-56) are swap-in dinners and are deliberately not on the three-week plan.
     for (const id of Object.keys(RECIPES).map(Number)) {
+      if (RECIPES[id].cuisine) continue;
       expect(planUses(id).length, `recipe #${id}`).toBeGreaterThan(0);
     }
+  });
+
+  it("groups the cuisine recipes five to a cuisine", () => {
+    expect(recipeIds("Indian")).toEqual([37, 38, 39, 40, 41]);
+    expect(recipeIds("Italian")).toEqual([42, 43, 44, 45, 46]);
+    expect(recipeIds("German")).toEqual([47, 48, 49, 50, 51]);
+    expect(recipeIds("South American")).toEqual([52, 53, 54, 55, 56]);
+  });
+
+  it("keeps cuisine recipes within the oil and fruit caps by tagging them", () => {
+    expect(tagsFor(54)).toContain("Oil");
+    expect(tagsFor(48)).toContain("Fruit");
+    expect(tagsFor(56)).toContain("Eat alone");
   });
 
   it("gives every recipe ingredients and steps", () => {

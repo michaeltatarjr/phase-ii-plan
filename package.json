@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "icons": "node scripts/make-icons.mjs",
-    "audit": "npm audit"
+    "audit": "npm audit",
+    "export:md": "node scripts/export-md.mjs"
   },
   "engines": {
     "node": ">=20"
@@ -26,6 +27,7 @@
     "@types/react": "^19.1.12",
     "@types/react-dom": "^19.1.9",
     "@vitejs/plugin-react": "^4.3.4",
+    "esbuild": "^0.25.12",
     "typescript": "~5.7.2",
     "vite": "^6.0.3",
     "vitest": "^5.1.2"

@@ -1,7 +1,8 @@
 # Phase II meal plan
 
-Phone-friendly PWA for a three-week Phase II cholesterol-lowering meal plan: 36 recipes (30 meals plus 6 chip swaps),
-day-by-day plan, shopping lists, prep guide, Publix grab-and-go meals and chip swaps. No dairy.
+Phone-friendly PWA for a three-week Phase II cholesterol-lowering meal plan: 56 recipes (30 meals, 6 chip swaps and 20
+Indian, Italian, German and South American swap-in dinners), day-by-day plan, shopping lists, prep guide, Publix
+grab-and-go meals and chip swaps. No dairy.
 
 This is a meal-planning tool built from a diet handout, not medical advice. Review the plan with a doctor or registered
 dietitian before relying on it.
@@ -30,7 +31,7 @@ npm run preview
 | --- | --- |
 | Plan | Opens here. Week-at-a-glance grid (days by breakfast, lunch, snack, dinner), weekly stats and the activity roster with checkboxes. |
 | Today | Pick a week and day (or set a start date and it opens on today). Shows the day's meals and a checklist of every activity. |
-| Recipes | All 36 recipes with ingredients, steps and where each is scheduled. Every recipe name in the app links here. |
+| Recipes | All 56 recipes with ingredients, steps and where each is scheduled. Filter by Quick, Mexican, Indian, Italian, German or South American. Every recipe name in the app links here. |
 | Shop | One checklist per week, grouped in Publix walk-through order. |
 | Prep | Weekly prep checklists (Sunday session plus midweek top-ups), a batch-cook guide with eight reusable bases, and a reference section. |
 | Go | Ten Publix grab-and-go meals with a label check, and the chip swaps. |
@@ -45,7 +46,7 @@ Edit the plan in `src/data/`:
 - `plan.ts`: the three weeks
 - `shopping.ts`, `prep.ts`, `batch.ts` (weekly prep and batch bases), `go.ts`, `chips.ts`
 
-`npm test` checks the data: every recipe is scheduled, every week stays within the limited-food caps, and there is no
+`npm test` checks the data: every core recipe (#1-36) is scheduled, every week stays within the limited-food caps, and there is no
 dairy, pork, canola or peanuts.
 
 ## Publish to GitHub Pages (when you are ready)
